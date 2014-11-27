@@ -1,4 +1,4 @@
-# Ide support
+# Ide support 3.0
 
 * toplevel completion (fields, locals, packages, types)
 * dot completion (fields, packages)
@@ -7,3 +7,4 @@
 * usage query (expression, type)
 * expr info query (type, kind)
 * using unsaved buffer for a file
+* machine-readable json output for everything 

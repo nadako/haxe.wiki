@@ -6,3 +6,4 @@
 * position query (expression, type)
 * usage query (expression, type)
 * expr info query (type, kind)
+* using unsaved buffer for a file

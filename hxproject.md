@@ -16,7 +16,7 @@ of processing (linters, formatters, etc).
 
 ## Project format
 
-TODO. Things to consider: easy for simple projects, flexible for complex build configurations (release/build, different targets, etc), per-directory overrides? (probably not)
+TODO. Things to consider: easy for simple projects, flexible for complex build configurations (release/build, different targets, etc), per-directory overrides? (probably not, but we might want to have "base project file" and a number of actual project files inheriting it).
 
 ## Tool
 
